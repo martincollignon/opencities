@@ -1,0 +1,5 @@
+# Sources for Copenhagen
+
+These parts of the map are under other terms than the rest of the city data. See [DATA-LICENSE.md](../../../DATA-LICENSE.md).
+
+- **Copenhagen:** heights, shapes and colors of roofs, and bare ground, from [Danmarks Højdemodel](https://www.dmikg.dk/om-dmi-kort-og-grunddata/vilkaar-og-priser) by Klimadatastyrelsen, its bare ground through [Mapterhorn](https://mapterhorn.com/), and the spring orthophoto by [GeoDanmark](https://www.geodanmark.dk/brugeradgang/vilkaar-for-data-anvendelse/), all [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The shapes of Nyhavn 9 to 17, the Church of Our Saviour and Rosenborg Castle were measured from the same scan for the [Copenhagen Twin](https://github.com/martincollignon/copenhagen-twin). OpenCities matched them to the map's buildings and simplified them. The fronts of Nyhavn 9 to 17 are measured from photos by [Jenny Andersson / News Øresund](https://commons.wikimedia.org/wiki/File:Nyhavn_9-17_(Copenhagen)_01.jpg) (CC BY 2.0) and [Liberaler Humanist](https://commons.wikimedia.org/wiki/File:Nyhavn_9,11,13,15_and_17_with_boats,_K%C3%B8benhavn.jpg) (CC BY-SA 3.0). No picture is copied.
